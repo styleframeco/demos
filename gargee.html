@@ -1,85 +1,319 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gargee Makeup Studio — Concept Preview by StyleFrame</title>
-<meta name="description" content="Unofficial concept preview: bridal packages and academy courses for Gargee Makeup Studio, Indore.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Unofficial concept preview for Gargee Makeup Studio, Indore — bridal packages and makeup academy courses.">
+<link rel="icon" href="data:,">
+<title>Gargee Makeup Studio — Indore (Concept Preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}body{font-family:Montserrat,system-ui,sans-serif;background:#F9F7F2;color:#2B2B28;line-height:1.6;padding-bottom:84px}
-.banner{position:sticky;top:0;z-index:9;background:#2B2B28;color:#F9F7F2;text-align:center;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px}
-.wrap{max-width:720px;margin:auto;padding:0 20px}
-.hero{padding:44px 0 28px;text-align:center}
-.eyebrow{color:#8A6D3B;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
-h1{font-family:"Cormorant Garamond",serif;font-size:clamp(42px,11vw,64px);line-height:1.05;font-weight:600;margin:12px 0}
-h1 em{color:#4A5D52}
-.sub{color:#4A5D52;max-width:520px;margin:auto}
-.photo{border:1px solid #C5A059;border-radius:180px 180px 18px 18px;overflow:hidden;margin:28px auto 8px;max-width:420px}
-.photo img{width:100%;height:420px;object-fit:cover;display:block}
-.caption{font-size:12px;color:#4A5D52;text-align:center}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0 8px}
-.btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
-.btn svg{width:20px;height:20px;fill:currentColor}
-.wa{background:#1FA855;color:#fff}.call{background:#2B2B28;color:#F9F7F2}
-section{padding:34px 0}
-h2{font-family:"Cormorant Garamond",serif;font-size:38px;line-height:1.1;margin-bottom:6px}
-.note{color:#4A5D52;font-size:14px;margin-bottom:18px}
-.card{background:#fff;border:1px solid #E7DFD2;border-radius:18px;padding:20px;margin-bottom:14px}
-.card h3{font-size:17px}.price{color:#8A6D3B;font-weight:700;margin:4px 0}
-.card p{font-size:14px;color:#4A5D52}
-.tag{display:inline-block;background:#EDF2EE;color:#4A5D52;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:600;margin-top:10px}
-.alt{background:#EDF2EE;border-radius:22px;padding:26px 20px}
-.steps{display:grid;gap:12px}.step{background:#fff;border-radius:14px;padding:16px 18px;font-size:14px}
-.step b{color:#8A6D3B}
-footer{text-align:center;font-size:13px;color:#4A5D52;padding:30px 20px}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;gap:10px;max-width:696px;margin:auto}
-.sticky a{flex:1;justify-content:center;box-shadow:0 8px 24px rgba(43,43,40,.22)}
-a:focus-visible{outline:3px solid #8A6D3B;outline-offset:2px}
-.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(16px);background:#2B2B28;color:#F9F7F2;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:10;max-width:92vw;text-align:center}
-.toast.show{opacity:1;transform:translateX(-50%)}
+  :root{
+    --ivory:#F9F7F2; --charcoal:#2B2B28; --sage:#4A5D52; --deep-gold:#8A6D3B; --gold:#C5A059;
+    --line:rgba(197,160,89,.45); --card:#FFFDF8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ivory);color:var(--charcoal);
+    font-family:"Montserrat",system-ui,sans-serif;font-size:16px;line-height:1.65;
+    overflow-x:clip;
+    padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .label{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--deep-gold);font-weight:600}
+  .demo-banner{background:var(--charcoal);color:#EFE9DC;text-align:center;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px}
+  .demo-banner strong{color:var(--gold);font-weight:600}
+
+  header{border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+  .wordmark{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;letter-spacing:.04em;text-decoration:none;line-height:1}
+  .wordmark small{display:block;font-family:"Montserrat",sans-serif;font-size:9.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--deep-gold);margin-top:5px}
+  .nav-links{display:flex;gap:6px;align-items:center}
+  .nav-links a{text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;padding:14px 12px;min-height:44px;display:inline-flex;align-items:center}
+  .nav-links a:hover{color:var(--deep-gold)}
+  @media(max-width:640px){
+    .wrap{padding:0 18px}
+    .demo-banner{font-size:10.5px;letter-spacing:.1em;padding:9px 12px;line-height:1.5}
+    .nav{padding-top:16px;padding-bottom:16px}
+    .wordmark{font-size:27px}
+    .wordmark small{font-size:9px;letter-spacing:.3em}
+    .nav-links a:not(.ig-link){display:none}
+    .nav-links a{padding:10px 6px}
+    .label{font-size:10.5px;letter-spacing:.22em;line-height:1.7}
+    .hero h1{font-size:clamp(42px,12.5vw,54px);margin:14px 0 16px}
+    .hero p.lead{font-size:16px;margin-bottom:22px}
+    .rating{flex-wrap:wrap;row-gap:2px;margin-bottom:26px}
+    .cta-row{flex-direction:column;gap:10px}
+    .cta-row .btn{width:100%}
+    .strip{padding:18px 0}
+    .strip li{font-size:20px;padding:0 15px}
+  }
+
+  .hero{padding-top:56px;padding-bottom:72px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(44px,7vw,76px);margin:18px 0 20px}
+  .hero h1 em{font-style:italic;color:var(--deep-gold)}
+  .hero p.lead{color:var(--sage);font-size:17px;max-width:46ch;margin:0 0 28px}
+  .rating{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;margin-bottom:34px}
+  .rating svg{flex:none}
+  .rating span{color:var(--sage);font-weight:500}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;
+    font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;text-decoration:none;cursor:pointer;
+    border:1px solid var(--charcoal);transition:background .25s,color .25s;font-family:inherit}
+  .btn-solid{background:var(--charcoal);color:var(--ivory)}
+  .btn-solid:hover{background:var(--deep-gold);border-color:var(--deep-gold)}
+  .btn-ghost{background:transparent;color:var(--charcoal)}
+  .btn-ghost:hover{border-color:var(--deep-gold);color:var(--deep-gold)}
+  .hero-grid>*,.services-grid>*,.visit-grid>*{min-width:0}
+  .hero-figure{margin:0;background:var(--card);border:1px solid var(--gold);padding:14px 14px 0;
+    box-shadow:0 18px 42px rgba(74,93,82,.10)}
+  .hero-figure img{width:100%;height:min(600px,72vh);object-fit:cover;object-position:center 38%}
+  .hero-figure figcaption{display:flex;align-items:center;gap:12px;padding:15px 2px 17px;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+  .hero-figure figcaption::before{content:"";flex:none;width:26px;height:1px;background:var(--gold)}
+  @media(max-width:860px){
+    .hero{padding-top:36px;padding-bottom:52px}
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero-figure{padding:10px 10px 0}
+    .hero-figure img{height:auto;aspect-ratio:4/4.6;max-height:560px}
+    .hero-figure figcaption{padding:13px 2px 15px;font-size:11px;letter-spacing:.1em}
+  }
+
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+  .strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 0}
+  .strip li{font-family:"Cormorant Garamond",serif;font-size:24px;font-style:italic;padding:0 22px;position:relative}
+  .strip li+li::before{content:"";position:absolute;left:0;top:50%;width:5px;height:5px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%)}
+
+  section{padding:84px 0}
+  .sec-head{max-width:640px;margin-bottom:48px}
+  .sec-head h2{font-size:clamp(36px,5vw,54px);margin:14px 0 14px}
+  .sec-head p{color:var(--sage);margin:0}
+  @media(max-width:640px){section{padding:60px 0}}
+
+  .services-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}
+  @media(max-width:900px){.services-grid{grid-template-columns:1fr}}
+  .svc-list{border-top:1px solid var(--line)}
+  .svc{width:100%;display:grid;grid-template-columns:1fr auto;gap:6px 20px;text-align:left;background:none;border:none;
+    border-bottom:1px solid var(--line);padding:24px 8px;cursor:pointer;font-family:inherit;color:inherit;min-height:44px;
+    transition:background .2s}
+  .svc:hover{background:rgba(197,160,89,.07)}
+  .svc .name{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;line-height:1.15;display:flex;align-items:center;gap:12px}
+  .svc .tick{flex:none;width:26px;height:26px;border:1px solid var(--gold);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:transparent;transition:background .2s,color .2s}
+  .svc[aria-pressed="true"] .tick{background:var(--charcoal);border-color:var(--charcoal);color:var(--ivory)}
+  .svc .desc{color:var(--sage);font-size:14px;grid-column:1;padding-left:38px;max-width:52ch}
+  .svc .meta{text-align:right}
+  .svc .price{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;white-space:nowrap}
+  .svc .time{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--deep-gold);margin-top:2px}
+  @media(max-width:520px){
+    .svc{padding:20px 4px;gap:5px 14px}
+    .svc .name{font-size:23px;gap:10px}
+    .svc .tick{width:24px;height:24px}
+    .svc .desc{padding-left:34px;font-size:13.5px}
+    .svc .price{font-size:22px}
+    .summary{padding:26px 20px}
+    .summary h3{font-size:27px}
+  }
+
+  .summary{background:var(--card);border:1px solid var(--gold);padding:32px 28px;position:sticky;top:24px}
+  @media(max-width:900px){.summary{position:static}}
+  .summary h3{font-size:30px;margin:10px 0 6px}
+  .summary .hint{color:var(--sage);font-size:14px;margin:0 0 20px}
+  .summary ul{list-style:none;margin:0 0 20px;padding:0;border-top:1px solid var(--line)}
+  .summary li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .summary li.empty{color:var(--sage);justify-content:flex-start}
+  .totals{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:24px}
+  .totals .t-label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--deep-gold);font-weight:600}
+  .totals .t-value{font-family:"Cormorant Garamond",serif;font-size:38px;font-weight:600}
+  .totals .t-time{font-size:13px;color:var(--sage)}
+  .summary .btn{width:100%;margin-bottom:12px}
+  .copy-note{font-size:13px;color:var(--sage);text-align:center;min-height:20px;margin:4px 0 0}
+  .demo-note{font-size:12.5px;color:var(--deep-gold);font-weight:600;letter-spacing:.04em;margin-top:18px}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+  .gallery-grid figure{margin:0;display:flex;flex-direction:column;min-width:0}
+  .gallery-grid img{width:100%;flex:1;min-height:0;object-fit:cover}
+  .g1{grid-column:span 5;aspect-ratio:4/5}
+  .g2{grid-column:span 7;aspect-ratio:7/5.6}
+  .g3{grid-column:span 7;aspect-ratio:7/5.6}
+  .g4{grid-column:span 5;aspect-ratio:4/5}
+  .gallery-grid figcaption{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);padding-top:12px}
+  @media(max-width:700px){
+    .gallery-grid{gap:14px 12px}
+    .g1,.g2,.g3,.g4{grid-column:span 6;aspect-ratio:3/3.9}
+    .gallery-grid figcaption{font-size:10.5px;letter-spacing:.1em;line-height:1.55;padding-top:10px}
+    .sec-head{margin-bottom:36px}
+    .sec-head h2{font-size:clamp(34px,9.5vw,44px)}
+    .info-row{gap:14px;padding:19px 0}
+    .info-row .v{font-size:15px;overflow-wrap:anywhere}
+  }
+  .photo-note{margin-top:26px;font-size:13px;color:var(--sage)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  @media(max-width:860px){.visit-grid{grid-template-columns:1fr;gap:40px}}
+  .visit-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
+  .info-rows{border-top:1px solid var(--line);margin-top:8px}
+  .info-row{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .info-row svg{flex:none;margin-top:3px;color:var(--deep-gold)}
+  .info-row .k{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--deep-gold);font-weight:600;margin-bottom:4px}
+  .info-row .v{font-size:16px}
+  .info-row a{text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px}
+  .info-row a:hover{color:var(--deep-gold)}
+
+  footer{border-top:1px solid var(--line);padding:44px 0 20px;text-align:center}
+  footer .fmark{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600}
+  footer p{color:var(--sage);font-size:13px;margin:10px auto 0;max-width:56ch}
+
+  .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(249,247,242,.96);
+    border-top:1px solid var(--gold);backdrop-filter:blur(6px);
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .sticky-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;align-items:stretch}
+  .sticky-bar a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;text-decoration:none;
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+  .sticky-call{border:1px solid var(--charcoal);color:var(--charcoal);background:var(--card)}
+  .sticky-wa{background:linear-gradient(180deg,#1FA855,#128C4B);color:#fff}
+  .sticky-wa:hover{background:linear-gradient(180deg,#128C4B,#0E7A3E)}
+  .wa-badge{flex:none;width:26px;height:26px;border-radius:50%;background:#25D366;
+    display:inline-flex;align-items:center;justify-content:center}
+  .sticky-wa .wa-badge{background:rgba(255,255,255,.22)}
+  .call-badge{flex:none;width:26px;height:26px;border-radius:50%;background:var(--charcoal);color:var(--ivory);
+    display:inline-flex;align-items:center;justify-content:center}
+  .demo-tag{font-size:9px;letter-spacing:.16em;border:1px solid var(--gold);color:var(--deep-gold);padding:2px 6px;border-radius:99px}
+  .sticky-wa .demo-tag{color:#fff;border-color:rgba(255,255,255,.65)}
+  @media(max-width:640px){
+    .sticky-bar{padding-left:12px;padding-right:12px}
+    .sticky-inner{grid-template-columns:1fr 1.35fr;gap:8px}
+    .sticky-bar a{font-size:11.5px;letter-spacing:.12em;gap:7px;min-height:54px}
+  }
+
+  .reveal{transition:opacity .6s ease}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+  }
+
+  .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(14px);background:var(--charcoal);color:#EFE9DC;padding:13px 20px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:92vw;text-align:center}
+  .toast.show{opacity:1;transform:translateX(-50%)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--card);border:1px solid var(--line);padding:28px 24px}
+  .step .n{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--deep-gold);line-height:1}
+  .step h3{font-size:24px;margin:10px 0 6px}
+  .step p{color:var(--sage);font-size:14px;margin:0}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--deep-gold);outline-offset:2px}
 </style></head><body>
-<div class="banner">Unofficial concept preview by StyleFrame — not the official website</div>
-<div class="wrap">
-<header class="hero">
-<p class="eyebrow">Indore · Bridal · Academy</p>
-<h1>Gargee <em>Makeup Studio</em></h1>
-<p class="sub">Bridal packages and academy courses — prices, details and booking in one place, so clients stop asking the same questions on DM.</p>
-<figure class="photo"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=840&q=80&auto=format&fit=crop" alt="Sample photo of makeup application"></figure>
-<p class="caption">Sample photo — your real work photos will replace this.</p>
-<div class="cta">
-<a class="btn wa" href="#" data-demo="WhatsApp" aria-label="WhatsApp enquiry (demo button)"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63m0-21.79C5.5.0.16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9C23.93 5.34 18.6 0 12.04 0"/></svg>WhatsApp</a>
-<a class="btn call" href="#" data-demo="Call" aria-label="Call (demo button)"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>Call</a>
+<div class="demo-banner">Unofficial concept preview by <strong>StyleFrame</strong> — not the official website</div>
+<header><div class="wrap nav">
+<a class="wordmark" href="#top">Gargee<small>Makeup Studio · Indore</small></a>
+<nav class="nav-links" aria-label="Page"><a href="#bridal">Bridal</a><a href="#academy">Academy</a><a href="#gallery">Gallery</a>
+<a class="ig-link" href="https://www.instagram.com/gargeemakeupstudio/" target="_blank" rel="noopener" aria-label="Gargee Makeup Studio on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></nav>
+</div></header>
+<main id="top">
+<div class="wrap hero"><div class="hero-grid">
+<div>
+<p class="label">Scheme 54 · Indore</p>
+<h1>Bridal beauty,<br>finished like <em>a portrait.</em></h1>
+<p class="lead">Bridal packages and academy courses in one place — prices, details and booking on a single mobile page, so clients and students stop asking the same questions on DM.</p>
+<p class="rating"><svg width="18" height="18" viewBox="0 0 24 24" fill="#8A6D3B" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/></svg>Bridal studio &amp; academy <span>· Indore</span></p>
+<div class="cta-row"><a class="btn btn-solid" href="#bridal">See bridal packages</a><a class="btn btn-ghost" href="#academy">Academy courses</a></div>
 </div>
-<p class="caption">Demo buttons — in the final website these open your WhatsApp chat and call dialer with your number.</p>
-</header>
-<section>
-<h2>Bridal Packages</h2>
-<p class="note">Sample prices shown for concept only — your real packages and prices will be added.</p>
-<div class="card"><h3>HD Bridal Makeup</h3><p class="price">Sample price ₹11,999</p><p>Makeup, hairstyling, draping and lashes for the wedding day.</p><span class="tag">Trial available</span></div>
-<div class="card"><h3>Airbrush Bridal Makeup</h3><p class="price">Sample price ₹16,999</p><p>Long-lasting airbrush finish, hairstyling, draping and lashes.</p><span class="tag">Most premium</span></div>
-<div class="card"><h3>Engagement / Reception Look</h3><p class="price">Sample price ₹6,999</p><p>Party-ready makeup and hairstyling for pre-wedding functions.</p></div>
-<div class="card"><h3>Pre-Bridal Rituals</h3><p class="price">Sample price on enquiry</p><p>Skin prep sessions before the wedding week.</p></div>
-</section>
-<section>
-<div class="alt">
-<h2>Makeup Academy</h2>
-<p class="note">Course details in one place — students see duration and fees without DMing first.</p>
-<div class="card"><h3>Professional Makeup Course</h3><p class="price">Sample fee on enquiry</p><p>Complete bridal and party makeup training with practice sessions.</p><span class="tag">Certificate</span></div>
-<div class="card"><h3>Self Makeup Course</h3><p class="price">Sample fee on enquiry</p><p>Learn your own everyday and party looks, step by step.</p></div>
-<div class="card"><h3>Hairstyling Course</h3><p class="price">Sample fee on enquiry</p><p>Bridal and party hairstyles, hands-on practice.</p></div>
+<figure class="hero-figure"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1100&q=80&auto=format&fit=crop" alt="Sample photo — bridal makeup being applied" fetchpriority="high">
+<figcaption>Sample photo — your real work replaces this</figcaption></figure>
+</div></div>
+<div class="strip" aria-hidden="true"><div class="wrap"><ul><li>HD Bridal</li><li>Airbrush</li><li>Engagement</li><li>Academy</li><li>Hairstyling</li></ul></div></div>
+
+<section id="bridal"><div class="wrap">
+<div class="sec-head"><p class="label">Bridal Packages</p><h2>Choose your look</h2>
+<p>Tap the package you want. Your enquiry builds up beside the menu — then copy it and send on WhatsApp.</p>
+<p class="demo-note">Sample prices — final after consultation</p></div>
+<div class="services-grid"><div class="svc-list" id="svcList" role="group" aria-label="Choose a package"></div>
+<aside class="summary" aria-live="polite"><p class="label">Your enquiry</p><h3 id="sumTitle">Nothing selected yet</h3>
+<p class="hint">Select one or more packages from the menu.</p>
+<ul id="sumList"><li class="empty">Your chosen packages will appear here.</li></ul>
+<div class="totals"><div><div class="t-label">Sample total</div><div class="t-time" id="sumTime">—</div></div><div class="t-value" id="sumPrice">₹0</div></div>
+<button class="btn btn-solid" id="copyBtn" type="button">Copy enquiry message</button>
+<a class="btn btn-ghost" href="#" data-demo="WhatsApp"><span class="wa-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg></span>Send on WhatsApp</a>
+<p class="copy-note" id="copyNote"></p><p class="demo-note">Sample prices — final after consultation</p></aside>
+</div></div></section>
+
+<section id="academy" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="label">Makeup Academy</p><h2>Learn the craft</h2>
+<p>Course details in one place — students see what is taught without DMing first.</p>
+<p class="demo-note">Sample fees — final on enquiry</p></div>
+<div class="svc-list">
+<div class="svc" style="cursor:default"><span class="name">Professional Makeup Course</span><span class="meta"><span class="price">On enquiry</span><span class="time">Sample fee</span></span><span class="desc">Complete bridal and party makeup training with guided practice sessions and certificate.</span></div>
+<div class="svc" style="cursor:default"><span class="name">Self Makeup Course</span><span class="meta"><span class="price">On enquiry</span><span class="time">Sample fee</span></span><span class="desc">Your own everyday and party looks, taught step by step for your face and skin.</span></div>
+<div class="svc" style="cursor:default"><span class="name">Hairstyling Course</span><span class="meta"><span class="price">On enquiry</span><span class="time">Sample fee</span></span><span class="desc">Bridal and party hairstyles with hands-on practice.</span></div>
+</div></div></section>
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="label">Gallery</p><h2>The lookbook</h2><p>Soft glam, clean skin, lasting finish — the direction your real portfolio will carry.</p></div>
+<div class="gallery-grid">
+<figure class="g1"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=900&q=80&auto=format&fit=crop" alt="Sample photo — bride portrait" loading="lazy"><figcaption>Sample — bridal portrait</figcaption></figure>
+<figure class="g2"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=1100&q=80&auto=format&fit=crop" alt="Sample photo — makeup studio" loading="lazy"><figcaption>Sample — inside a studio</figcaption></figure>
+<figure class="g3"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1100&q=80&auto=format&fit=crop" alt="Sample photo — makeup palette and brushes" loading="lazy"><figcaption>Sample — the kit</figcaption></figure>
+<figure class="g4"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=900&q=80&auto=format&fit=crop" alt="Sample photo — cosmetics flat lay" loading="lazy"><figcaption>Sample — colour story</figcaption></figure>
 </div>
-</section>
-<section>
-<h2>Booking, in 3 steps</h2>
+<p class="photo-note">Sample photos from a free licensed library — the final website will carry your own latest work, with your permission.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="label">Booking</p><h2>Three simple steps</h2></div>
 <div class="steps">
-<div class="step"><b>1.</b> Client taps WhatsApp and shares the wedding or course date.</div>
-<div class="step"><b>2.</b> You confirm availability and the exact package price.</div>
-<div class="step"><b>3.</b> Date is locked with a small token advance.</div>
-</div>
-</section>
-<footer>
-<p><strong>Concept preview by StyleFrame.</strong> This is not Gargee Makeup Studio's official website. Photos and prices are samples. Final website will use your real photos, packages, timings, address and WhatsApp number.</p>
-</footer>
-</div>
-<nav class="sticky" aria-label="Quick contact">
-<a class="btn wa" href="#" data-demo="WhatsApp" aria-label="WhatsApp (demo button)">WhatsApp</a>
-<a class="btn call" href="#" data-demo="Call" aria-label="Call (demo button)">Call</a>
-</nav>
-<div class="toast" id="toast" role="status"></div><script>document.querySelectorAll("[data-demo]").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();var t=document.getElementById("toast");t.textContent="Demo button — in the final website this opens your "+b.dataset.demo+(b.dataset.demo==="WhatsApp"?" chat.":" dialer.");t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600)})})</script></body></html>
+<div class="step"><div class="n">1</div><h3>Share your date</h3><p>Client taps WhatsApp and shares the wedding or course date.</p></div>
+<div class="step"><div class="n">2</div><h3>Confirm the package</h3><p>You confirm availability and the exact package price.</p></div>
+<div class="step"><div class="n">3</div><h3>Date locked</h3><p>The date is locked with a small token advance.</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div class="fmark">Gargee Makeup Studio</div>
+<p>Unofficial concept preview by StyleFrame — not the official website. Photos and prices are samples. The final website will use your real photos, packages, timings, address and WhatsApp number.</p></div></footer>
+<div class="sticky-bar"><div class="sticky-inner">
+<a class="sticky-call" href="#" data-demo="Call"><span class="call-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg></span>Call <span class="demo-tag">Demo</span></a>
+<a class="sticky-wa" href="#" data-demo="WhatsApp"><span class="wa-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg></span>WhatsApp <span class="demo-tag">Demo</span></a>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+var SERVICES=[
+{id:"hd",name:"HD Bridal Makeup",desc:"Makeup, hairstyling, draping and lashes for the wedding day. Trial available.",price:11999,time:"Wedding day"},
+{id:"air",name:"Airbrush Bridal Makeup",desc:"Long-lasting airbrush finish with hairstyling, draping and lashes.",price:16999,time:"Wedding day"},
+{id:"eng",name:"Engagement / Reception",desc:"Party-ready makeup and hairstyling for pre-wedding functions.",price:6999,time:"Function day"},
+{id:"pre",name:"Pre-Bridal Rituals",desc:"Skin-prep sessions in the weeks before the wedding.",price:4999,time:"Sessions"}
+];
+var selected={},list=document.getElementById("svcList"),sumList=document.getElementById("sumList"),
+sumTitle=document.getElementById("sumTitle"),sumPrice=document.getElementById("sumPrice"),
+sumTime=document.getElementById("sumTime"),copyBtn=document.getElementById("copyBtn"),copyNote=document.getElementById("copyNote");
+function inr(n){return "₹"+n.toLocaleString("en-IN")}
+SERVICES.forEach(function(s){
+ var b=document.createElement("button");b.type="button";b.className="svc";b.setAttribute("aria-pressed","false");
+ b.innerHTML='<span class="name"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>'+s.name+'</span><span class="meta"><span class="price">'+inr(s.price)+'</span><span class="time">Sample · '+s.time+'</span></span><span class="desc">'+s.desc+'</span>';
+ b.addEventListener("click",function(){if(selected[s.id]){delete selected[s.id];b.setAttribute("aria-pressed","false")}else{selected[s.id]=s;b.setAttribute("aria-pressed","true")}render()});
+ list.appendChild(b);
+});
+function chosen(){return SERVICES.filter(function(s){return selected[s.id]})}
+function message(){var items=chosen();if(!items.length)return "Hello Gargee Makeup Studio, I would like to enquire about bridal packages. Please share details.";
+ var total=items.reduce(function(a,s){return a+s.price},0);
+ return "Hello Gargee Makeup Studio, I would like to enquire about:\n"+items.map(function(s){return "- "+s.name+" (sample "+inr(s.price)+")"}).join("\n")+"\nSample total: "+inr(total)+"\nPlease confirm the final price and availability. Thank you!";}
+function render(){var items=chosen();copyNote.textContent="";
+ if(!items.length){sumTitle.textContent="Nothing selected yet";sumList.innerHTML='<li class="empty">Your chosen packages will appear here.</li>';sumPrice.textContent="₹0";sumTime.textContent="—";}
+ else{var total=items.reduce(function(a,s){return a+s.price},0);
+  sumTitle.textContent=items.length+(items.length===1?" package":" packages")+" selected";
+  sumList.innerHTML=items.map(function(s){return "<li><span>"+s.name+"</span><span>"+inr(s.price)+"</span></li>"}).join("");
+  sumPrice.textContent=inr(total);sumTime.textContent="Sample prices only";}}
+render();
+copyBtn.addEventListener("click",function(){var text=message();
+ function done(){copyNote.textContent="Enquiry message copied — paste it into WhatsApp."}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback()})}else fallback();
+ function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");done()}catch(e){copyNote.textContent="Copy did not work here — use the WhatsApp button instead."}
+  document.body.removeChild(ta);}});
+document.querySelectorAll("[data-demo]").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();
+ var t=document.getElementById("toast");t.textContent="Demo button — in the final website this opens your "+b.dataset.demo+(b.dataset.demo==="WhatsApp"?" chat.":" dialer.");
+ t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600);})});
+})();
+</script></body></html>
